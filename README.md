@@ -128,4 +128,4 @@ Implementation details live in `ccf_medication/models/calls.py` (e.g., `run_me_m
 The results here are partly based on data from the Crohn’s & Colitis Foundation’s IBD Plexus platform and SPARC IBD cohort. We thank the Foundation and participating patients and sites.
 
 # License
-This project is licensed under the terms of the LICENSE file included in this repository.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
